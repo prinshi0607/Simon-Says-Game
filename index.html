@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="A modern, responsive Simon Says memory game built with HTML5, CSS3, and vanilla JavaScript.">
+    <title>Simon Says Game</title>
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect x='4' y='4' width='26' height='26' rx='7' fill='%23ef4444'/%3E%3Crect x='34' y='4' width='26' height='26' rx='7' fill='%23facc15'/%3E%3Crect x='4' y='34' width='26' height='26' rx='7' fill='%2310b981'/%3E%3Crect x='34' y='34' width='26' height='26' rx='7' fill='%23a855f7'/%3E%3C/svg%3E">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="game-wrapper">
+        <header class="game-header">
+            <h1>Simon Says</h1>
+            <p class="subtitle">Watch the pattern, remember the order, repeat the sequence.</p>
+        </header>
+
+        <section class="scoreboard" aria-label="Game statistics">
+            <div class="stat-card">
+                <span class="stat-label">Level</span>
+                <span id="level-value" class="stat-value">0</span>
+            </div>
+            <div class="stat-card">
+                <span class="stat-label">Best</span>
+                <span id="high-score-value" class="stat-value">0</span>
+            </div>
+            <button id="sound-toggle" class="sound-btn" type="button" aria-pressed="true" aria-label="Toggle sound effects">
+                Sound: On
+            </button>
+        </section>
+
+        <p id="status-text" class="status-text" aria-live="polite">
+            Press any key or tap <strong>Start Game</strong> to play
+        </p>
+
+        <section class="board" id="game-board" role="group" aria-label="Simon color pads">
+            <button class="pad pad--red" type="button" id="red" data-color="red" aria-label="Red pad"></button>
+            <button class="pad pad--yellow" type="button" id="yellow" data-color="yellow" aria-label="Yellow pad"></button>
+            <button class="pad pad--green" type="button" id="green" data-color="green" aria-label="Green pad"></button>
+            <button class="pad pad--purple" type="button" id="purple" data-color="purple" aria-label="Purple pad"></button>
+        </section>
+
+        <div class="controls">
+            <button id="start-btn" class="start-btn" type="button">Start Game</button>
+        </div>
+
+        <footer class="game-footer">
+            <p>Built with HTML, CSS &amp; Vanilla JavaScript</p>
+        </footer>
+    </main>
+
+    <script src="app.js" defer></script>
+</body>
+</html>
