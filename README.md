@@ -9,8 +9,7 @@ A modern, responsive **Simon Says** memory game built with **HTML5**, **CSS3**, 
 
 ## Live Demo
 
-> Once deployed on **Vercel** (or **GitHub Pages**), add your live link here:  
-> `https://YOUR_PROJECT_NAME.vercel.app`
+Play the live game here: **[simon-says-playgame.vercel.app](https://simon-says-playgame.vercel.app)**
 
 ## Features
 
@@ -51,11 +50,11 @@ simon-says-game/
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/YOUR_USERNAME/simon-says-game.git
+   git clone https://github.com/prinshi0607/Simon-Says-Game.git
    ```
 2. Open the project folder:
    ```bash
-   cd simon-says-game
+   cd Simon-Says-Game
    ```
 3. Open `index.html` directly in your browser (or use the **Live Server** extension in VS Code).
 
